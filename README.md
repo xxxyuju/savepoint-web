@@ -1,38 +1,26 @@
-# .
+# $avepoint (savepoint-web)
 
-This template should help get you started developing with Vue 3 in Vite.
+> KB IT's your life · 가계부, 목표·한도 관리, 그룹 챌린지를 제공하는 Vue 3 웹 프론트엔드 (팀 프로젝트)
 
-## Recommended IDE Setup
+## 주요 기능
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- 거래 내역 입력·조회
+- 대시보드 (수입·지출 요약, 목표·한도)
+- 월별 재정 요약 (카테고리 도넛 차트, 월별 추이)
+- 그룹 레이스
+- 마이페이지
 
-## Recommended Browser Setup
+## 담당
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+월별 재정 요약 페이지
 
-## Customize configuration
+## 기술 스택
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Vue 3 · Vite · Pinia · Vue Router · Axios
 
-## Project Setup
+## 실행
 
-```sh
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
 ```
